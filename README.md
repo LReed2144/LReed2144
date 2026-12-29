@@ -1,6 +1,6 @@
 # Lyndsey Reed
 
-**Co-founder & Head of AI Product at [Accendra](https://accendra.io).** I design, build and ship AI agents and automation for healthcare service businesses.
+**Founder at [Accendra](https://accendra.io).** I design, build and ship technology.
 
 Product manager and software engineer in one. I run the discovery, design the agent, write the evals and ship the code.
 
